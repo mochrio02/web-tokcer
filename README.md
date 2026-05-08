@@ -1,3 +1,3 @@
-# Proyek Website Tokcer
+# Proyek Website TOKCER
 
-Proyek website tokcer menggunakan HTML, CSS, & SASS
+Proyek website TOKCER menggunakan HTML, CSS, & SASS
